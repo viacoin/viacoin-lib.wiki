@@ -19,7 +19,8 @@ Create an empty GitHub repository. Let's suppose its URL is https://github.com/v
 Now clone this repository to your system:
 
 >git clone https://github.com/viacoin/viacoin-lib-repo.git
-Copy the artifact generated under the mvn-repo folder (in the previous step), and then push it to the repository.
+
+Copy the folders generated under the mvn-repo folder (in the previous step), and then push it to the repository.
 
 It should look something like this:
 
