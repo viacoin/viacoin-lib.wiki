@@ -12,7 +12,7 @@ Let's create a project. We will export this project as artifact so that it can b
 ```
 
 In viacoin-lib to get the jar files etc, cd into the directory and use 
-```mvn deploy```
+```mvn deploy -DskipTests```
 
 Create an empty GitHub repository. Let's suppose its URL is https://github.com/viacoin/viacoin-lib-repo.git
 
